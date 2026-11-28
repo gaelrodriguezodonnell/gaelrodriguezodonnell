@@ -2,7 +2,7 @@
 
 Data Science student at UNC-Chapel Hill (B.A. Data Science, minor in Business Administration through Kenan-Flagler, Class of 2029).
 
-I'm interested in **machine learning, data analytics, and applying AI to real business problems**, especially helping organizations turn their data into better decisions.
+I'm interested in machine learning, data analytics, and applying AI to real business problems, especially helping organizations turn their data into better decisions.
 
 ## Experience
 
